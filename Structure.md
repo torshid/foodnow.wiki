@@ -5,4 +5,4 @@
 
 ### signlog
 * **/signup** user registration
-* **/login[/<redirect_url>]** user login with optional redirection
+* **/login[/redirect_url]** user login with optional redirection
