@@ -8,10 +8,12 @@ The common module regroups methods which are often used by entities to avoid red
 
 ### Entities
 Entities are distinct parts of the project, an entity depends on other entities minimally.
-* They must be in the folder _/entities/_ of the project.
+* They must be in the folder _/entities_ of the project.
 * They are automatically loaded to the server.
 * Each entity should have a main variable called **page** of type _Blueprint_.
-* An entity can have a method called **reset**. All the reset methods are called when the website should be reset. A reset can be anything, but in general, it drops and recreates the tables the entity works on.
+* An entity can have a method called **reset**. All the reset methods are called when the website should be reset. 
+* An entity can have its own css and js files, we should be in the _/static_ folder and have the names **<entity>.css** and **<entity>.js**.
+A reset can be anything, but in general, it drops and recreates the tables the entity works on.
 
 Example of a basic entity accessible with the links _/example_ and _/hello_:
 ```python
