@@ -6,3 +6,34 @@ Entities are distinct parts of the project, an entity depends on other entities 
 * They are automatically loaded to the server.
 * Each entity should have a main variable called **page** of type _Blueprint_.
 * An entity can have a method called **reset**. All the reset methods are called when the website should be reset. A reset can be anything, but in general, it drops and recreates the tables the entity works on.
+
+Example of a basic entity accessible with the links _/example_ and _/hello_:
+```python
+from flask import render_template
+from common import *
+
+import datetime
+
+page = Blueprint(__name__)
+
+@page.route('/example')
+def main():
+    now = datetime.datetime.now()
+    return render_template('example.html', current_time = now.ctime())
+
+@page.route('/hello')
+def main():
+    return 'hello'
+
+def reset():
+    with db() as connection:
+        with connection.cursor() as cursor:
+            try:
+                cursor.execute("""DROP TABLE IF EXISTS examples""")
+                cursor.execute("""CREATE TABLE examples (id SERIAL, example VARCHAR UNIQUE)""")
+            except dbapi2.Error:
+                connection.rollback()
+            else:
+                connection.commit()
+    return
+```
