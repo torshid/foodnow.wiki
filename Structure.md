@@ -14,3 +14,6 @@
 ### managerestos
 * **/new-restaurant** creating a new restaurant
 * **/[_name_]/panel** management panel of restaurant _name_
+
+### reset
+* **/reset** resets the whole database
