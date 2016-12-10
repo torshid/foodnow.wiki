@@ -4,5 +4,6 @@
 * **/** _root_
 
 ### signlog
-* **/signup** user registration
-* **/login[/redirect_url]** user login with optional redirection
+* **/signup** _user registration_
+* **/login[/redirect_url]** _user login with optional redirection_
+* **/logout** _user logout_
