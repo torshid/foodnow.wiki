@@ -7,7 +7,8 @@
 * **password** _VARCHAR_ hashed password
 
 ### restos
-* **name**
-* **pseudo**
-* **mail**
-* **phone**
+* **id** _SERIAL_ identifier
+* **name** _VARCHAR_ name
+* **pseudo** _VARCHAR, UNIQUE_ @name
+* **mail** _VARCHAR_ contact email address
+* **phone** _VARCHAR_ contact phone number
