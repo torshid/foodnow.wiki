@@ -1,5 +1,8 @@
 ## This wiki is about the architecture of the project.
 
+### Config module
+The config module is a configuration file, which defines database credentials, and many other parameters such as the min and max length of a user's email address.
+
 ### Jinja module
 The jinja module regroups python methods callable by templates. The _checkSessions_ method is called in the beginning of each layout to manage the user state (if connected or not, by the use of cookies and sessions). Another necessary method is _isLogged_ to check whether the the current user is logged in.
 
@@ -11,9 +14,8 @@ Entities are distinct parts of the project, an entity depends on other entities 
 * They must be in the folder _/entities_ of the project.
 * They are automatically loaded to the server.
 * Each entity should have a main variable called **page** of type _Blueprint_.
-* An entity can have a method called **reset**. All the reset methods are called when the website should be reset. 
-* An entity can have its own css and js files, we should be in the _/static_ folder and have the names **<entity>.css** and **<entity>.js**.
-A reset can be anything, but in general, it drops and recreates the tables the entity works on.
+* An entity can have a method called **reset**. All the reset methods are called when the website should be reset. A reset can be anything, but in general, it drops and recreates the tables the entity works on.
+* An entity can have its own css and js files beside the main ones (called _style.css_ and _common.js_), we should be in the _/static_ folder and have the names **<entity>.css** and **<entity>.js**.
 
 Example of a basic entity accessible with the links _/example_ and _/hello_:
 ```python
