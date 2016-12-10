@@ -6,7 +6,10 @@
 ### signlog
 * **/signup** user registration
 * **/login[/_redirect_url_]** user login with optional redirection
-* **/logout** user logout
+* **/logout** user logout 
+
+### resto
+* **/[_name_]** restaurant _name_ home
 
 ### managerestos
 * **/new-restaurant** creating a new restaurant
