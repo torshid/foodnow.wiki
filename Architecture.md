@@ -1,5 +1,8 @@
 ## This wiki is about the architecture of the project.
 
+### Common module
+The common module regroups methods which are often used by entities to avoid redundancy. Some examples are _md5_, _validPhone_, _redirectLogin_. The main function is _db()_ which should be used for creating a new connection to the database.
+
 ### Entities
 Entities are distinct parts of the project, an entity depends on other entities minimally.
 * They must be in the folder _/entities/_ of the project.
