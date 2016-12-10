@@ -1,9 +1,13 @@
 ## This wiki is a listing of all the pages the website has by entity.
 
 ### home
-* **/** _root_
+* **/** root
 
 ### signlog
-* **/signup** _user registration_
-* **/login[/redirect_url]** _user login with optional redirection_
-* **/logout** _user logout_
+* **/signup** user registration
+* **/login[/_redirect_url_]** user login with optional redirection
+* **/logout** user logout
+
+### managerestos
+* **/new-restaurant** creating a new restaurant
+* **/[_name_]/panel** management panel of restaurant _name_
