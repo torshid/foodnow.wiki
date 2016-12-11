@@ -12,3 +12,11 @@
 * **pseudo** _VARCHAR, UNIQUE_ @name
 * **mail** _VARCHAR_ contact email address
 * **phone** _VARCHAR_ contact phone number
+
+### followers
+* **follower** _INTEGER_ FOREIGN KEY references users(id)
+* **followed** _INTEGER_ FOREIGN KEY references users(id)
+
+### restolikes
+* **userId** _INTEGER_ FOREIGN KEY references users(id)
+* **restoId** _INTEGER_ FOREIGN KEY references restos(id)
