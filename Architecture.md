@@ -7,7 +7,12 @@ The config module is a configuration file, which defines database credentials, a
 The jinja module regroups python methods callable by templates. The _checkSessions_ method is called in the beginning of each layout to manage the user state (if connected or not, by the use of cookies and sessions). Another necessary method is _isLogged_ to check whether the the current user is logged in.
 
 ### Common module
-The common module regroups methods which are often used by entities to avoid redundancy. Some examples are _md5_, _validPhone_, _redirectLogin_. The main function is _db_ which should be used for creating a new connection to the database (an example is given below).
+The common module regroups methods which are often used by entities to avoid redundancy. Some examples are _md5_, _validPhone_, _redirectLogin_. The method to be used for creating a new connection to the database is _db_. There are also important methods to make queries easily such as _selectone_, _insert_ or _delete_.
+These functions basically convert a given dictionary to an SQL query:
+```python
+selectone('users', { 'id' : 1 }) # SELECT * FROM users WHERE id = 1
+insert('employees', { 'restoid' : 5, 'userid' : 8, 'role' : 1 }) # INSERT INTO employees (restoid, userid, role) VALUES (5, 8, 1)
+```
 
 ### Entities
 Entities are distinct parts of the project, an entity depends on other entities minimally.
