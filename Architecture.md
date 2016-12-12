@@ -8,7 +8,7 @@ The jinja module regroups python methods callable by templates. The _checkSessio
 
 ### Common module
 The common module regroups methods which are often used by entities to avoid redundancy. Some examples are _md5_, _validPhone_, _redirectLogin_. The method to be used for creating a new connection to the database is _db_. There are also important methods to make queries easily such as _selectone_, _insert_ or _delete_.
-These functions basically convert a given dictionary to an SQL query:
+These functions basically convert a given dictionary to an SQL query, execute it, and returns desired results:
 ```python
 selectone('users', { 'id' : 1 }) # SELECT * FROM users WHERE id = 1
 insert('employees', { 'restoid' : 5, 'userid' : 8, 'role' : 1 }) # INSERT INTO employees (restoid, userid, role) VALUES (5, 8, 1)
