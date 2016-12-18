@@ -15,6 +15,13 @@
 * **accessible** _BOOLEAN_ page accessible by everyone
 * **warnmsg** _VARCHAR_ warning message if page not accessible
 
+### menus
+* **id** _SERIAL_ identifier
+* **restoid** _INTEGER_ belonging restaurant
+* **name** _VARCHAR_ name
+* **disposition** _SMALLINT_ order of appearence
+* **visible** _BOOLEAN_ accessible by everyone
+
 ### employees
 * **id** _SERIAL_ identifier
 * **restoid** _INTEGER_ employer
