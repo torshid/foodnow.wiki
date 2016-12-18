@@ -12,6 +12,14 @@
 * **pseudo** _VARCHAR, UNIQUE_ @name
 * **mail** _VARCHAR_ contact email address
 * **phone** _VARCHAR_ contact phone number
+* **accessible** _BOOLEAN_ page accessible by everyone
+* **warnmsg** _VARCHAR_ warning message if page not accessible
+
+### employees
+* **id** _SERIAL_ identifier
+* **restoid** _INTEGER_ employer
+* **userid** _INTEGER_ employee
+* **role** _SMALLINT_ hierarchy
 
 ### followers
 * **follower** _INTEGER_ FOREIGN KEY references users(id)
