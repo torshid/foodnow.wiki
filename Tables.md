@@ -14,6 +14,8 @@
 * **phone** _VARCHAR_ contact phone number
 * **accessible** _BOOLEAN_ page accessible by everyone
 * **warnmsg** _VARCHAR_ warning message if page not accessible
+* **currency** _VARCHAR_ currency to be displayed in menus
+* **description** _VARCHAR_ short description
 
 ### menus
 * **id** _SERIAL_ identifier
@@ -21,6 +23,15 @@
 * **name** _VARCHAR_ name
 * **disposition** _SMALLINT_ order of appearence
 * **visible** _BOOLEAN_ accessible by everyone
+
+### dishes
+* **id** _SERIAL_ identifier
+* **menuid** _INTEGER_ belonging menu
+* **name** _VARCHAR_ name
+* **price** _REAL_ price
+* **disposition** _SMALLINT_ order of appearence
+* **visible** _BOOLEAN_ accessible by everyone
+* **deleted** _BOOLEAN_ if should be ignored in listings
 
 ### employees
 * **id** _SERIAL_ identifier
