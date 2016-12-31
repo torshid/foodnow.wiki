@@ -54,4 +54,4 @@ def reset():
 ```
 
 ### Tables
-Tables is a folder which contains modules dealing with database operations. These must be imported to modules when needed. For example, the module _users_ (referring to the table of the same name) have methods for creating a new user, loading a user from credentials (mail, password) or by id.
+Tables is a folder which contains modules dealing with database operations. These must be imported to entities when needed. For example, the module _users_ (referring to the table of the same name) have methods for creating a new user, loading a user from credentials (mail, password) or by id.
