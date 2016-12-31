@@ -13,19 +13,26 @@
 
 ### panel
 * **/[_name_]/panel** management panel of restaurant _name_
-* **/[_name_]/panel/settings** settings of restaurant _name_
-* **/[_name_]/panel/reviews** reviews management of restaurant _name_
-* **/[_name_]/panel/statistics** statistics of restaurant _name_
+* **/[_name_]/panel/settings** settings
+* **/[_name_]/panel/reviews** reviews management
+* **/[_name_]/panel/statistics** statistics
 
 ### managerestos
 * **/new-restaurant** creating a new restaurant
 
 ### managemenus
-* **/[_name_]/panel/menus** menus restaurant _name_
-* **/[_name_]/panel/menus/new-menu** create a new menu for restaurant _name_
-* **/[_name_]/panel/menus/[_id_]** view menu with _id_ for restaurant _name_
-* **/[_name_]/panel/menus/[_id_]/edit** edit menu with _id_ for restaurant _name_
-* **/[_name_]/panel/menus/[_id_]/delete** delete menu with _id_ for restaurant _name_
+* **/[_name_]/panel/menus** menus of restaurant _name_
+* **/[_name_]/panel/menus/new-menu** create a new menu
+* **/[_name_]/panel/menus/[_id_]** view menu with _id_
+* **/[_name_]/panel/menus/[_id_]/edit** edit menu with _id_
+* **/[_name_]/panel/menus/[_id_]/delete** delete menu with _id_
+
+### managedishes
+* **/[_name_]/panel/menus/[_menuid_]/dishes/new** create dish for menu with _menuid_ for restaurant _name_
+* **/[_name_]/panel/menus/[_menuid_]/dishes/[_id_]** view dish with _id_
+* **/[_name_]/panel/menus/[_menuid_]/dishes/[_id_]/edit** edit dish with _id_
+* **/[_name_]/panel/menus/[_menuid_]/dishes/[_id_]/delete** delete dish with _id_
 
 ### reset
 * **/reset** resets the whole database
+* **/reset/[_entity_]** resets a specific entity
