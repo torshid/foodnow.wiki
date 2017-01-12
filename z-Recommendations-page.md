@@ -1,0 +1,1 @@
+![](https://github.com/torshid/foodnow-screens/blob/master/recommendations.png)
