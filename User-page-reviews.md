@@ -1,1 +1,0 @@
-[z user page reviews](https://github.com/torshid/foodnow-screens/blob/master/user_page_reviews.png)
